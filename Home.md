@@ -1,6 +1,6 @@
 # Kinetic Display
 
-> [!VIDEO https://www.youtube.com/embed/vFLpjOTYWNc]
+<iframe width="709" height="399" src="https://www.youtube.com/embed/vFLpjOTYWNc" title="Blue Kinetic Display" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 The display is a digital clock, date, indoor and outdoor temperature and humidity display. It has a white face and numbers that light when extended. The numbers are made up of segments that extend or retract to display time, date, temperature, and humidity. The display has four digits numbered 0 through 3 with a colon between digit 1 and 2. The colon is made up of two segments, an upper and a lower, which are retracted or extended for time, date, indoor or outdoor temperature and humidity.
 
