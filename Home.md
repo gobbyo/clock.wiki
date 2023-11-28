@@ -4,6 +4,8 @@
 
 The display is a digital clock, date, indoor and outdoor temperature and humidity display. It has a white face and numbers that light when extended. The numbers are made up of segments that extend or retract to display time, date, temperature, and humidity. The display has four digits numbered 0 through 3 with a colon between digit 1 and 2. The colon is made up of two segments, an upper and a lower, which are retracted or extended for time, date, indoor or outdoor temperature and humidity.
 
+![displayback]
+
 ## Display Elements
 
 - **Segments**. The segments are the basic units that form the numbers and the colon. They are lit hexagons that move in and out of the white face. Each segment has a letter assigned to it, from A to G. There are seven segments for each digit, and two segments for the colon.
@@ -56,6 +58,7 @@ Indoor and outdoor humidity is the fourth display each minute.  Indoor and outdo
 Like temperature, the INTERIOR humidity displays when the UPPER colon is extended and the lower retracted.  The EXTERIOR humidity displays when the LOWER colon is extended and the upper retracted.  This example shows the OUTDOOR humidity as 93%.
 <!-- images -->
 [displayelements]: media/illustration-display-elements.png
+[displayback]: media/illustration-back.png
 [illustration-time]: media/illustration-time.png
 [illustration-date]: media/illustration-date.png
 [illustration-temp]: media/illustration-temp.png
