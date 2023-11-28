@@ -13,7 +13,7 @@ Time displays when the upper and lower colons are EXTENDED. The example shows th
 
 The second display each minute is the month and day.  Month is displayed on the left face of the display and the day is on the right face.
 
-![illustration-time]
+![illustration-date]
 
 **Displays for 10 seconds** each minute from 15 to 25 seconds.
 
@@ -41,6 +41,6 @@ Like temperature, the INTERIOR humidity displays when the UPPER colon is extende
 
 <!-- images -->
 [illustration-time]: media/illustration-time.png
-[illustration-time]: media/illustration-date.png
+[illustration-date]: media/illustration-date.png
 [illustration-temp]: media/illustration-temp.png
 [illustration-humid]: media/illustration-humid.png
