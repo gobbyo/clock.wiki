@@ -1,10 +1,12 @@
 # Kinetic Display
 
-![displayelements]
+> [!VIDEO https://www.youtube.com/embed/vFLpjOTYWNc]
 
 The display is a digital clock, date, indoor and outdoor temperature and humidity display. It has a white face and numbers that light when extended. The numbers are made up of segments that extend or retract to display time, date, temperature, and humidity. The display has four digits numbered 0 through 3 with a colon between digit 1 and 2. The colon is made up of two segments, an upper and a lower, which are retracted or extended for time, date, indoor or outdoor temperature and humidity.
 
 ## Front Display Elements
+
+![displayelements]
 
 - **Segments**. The segments are the basic units that form the numbers and the colon. They are lit hexagons that move in and out of the white face. Each segment has a letter assigned to it, from A to G. There are seven segments for each digit, and two segments for the colon.
 - **Numbers**. The numbers are the digits that show the time, month and day, and temperature or humidity. Digits are made up of segments that are extended and lit depending on its value. For example, the time of 12:43 from left to right: number 1 is digit 0 with segments B and C extended, number 2 is digit 1 with segments A, B, G, E, and D extended, number 4 is digit 2 with segments B, C, F, and G, extended and number 3 with segments A, B, C, D, and G extended.
