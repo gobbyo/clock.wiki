@@ -1,5 +1,7 @@
 # Rotating Displays
 
+Each minute the display shows time, date, indoor and outdoor temperature and humidity.
+
 ## Time
 The digital clock showing the time (12 or 24 hour) occurs the first and last display each minute.
 
