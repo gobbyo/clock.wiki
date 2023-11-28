@@ -1,4 +1,4 @@
-# Kinetic Display
+# Introduction to the Kinetic Display
 
 ![displayelements]
 

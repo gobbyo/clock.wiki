@@ -2,4 +2,5 @@ Welcome to the kinetic display wiki!
 
 Contents
 
-Introduction to the Kinetic Display
+1. [Introduction to the Kinetic Display](intro.md)
+1. [Rotating Displays](rotatingdisplays.md)
