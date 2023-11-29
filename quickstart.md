@@ -34,9 +34,9 @@ Following the diagram above:
 1. Skip the “Display” settings for digits 0-3.  See the instructions on Segment Retract and Extend Adjustments that detail how settings are used to fine tune the distance each segment extends or retracts.
 1. Select the “submit” button to complete your settings as follows,  
 
-   ![savedsettings]
+![savedsettings]
 
-1. The LEDs in the back of the display will turn on and off in the following sequence:
+7. The LEDs in the back of the display will turn on and off in the following sequence:
 
 |Seq  |LED  |Action  |Duration  |
 |:---------:|:---------:|:---------|:---------|
