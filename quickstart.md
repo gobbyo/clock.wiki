@@ -23,20 +23,20 @@
 
 This page connects the display to your WIFI network.  Note that your display will not work until you successfully provide a valid SSID and Password to your WIFI network and select the “Submit” button.
 
-![segmentadjustment]
+:::image type="content" source="media/segmentadjustmentlinks.png" alt-text="Settings admin page":::
 
 Following the diagram above:
 
 1. Provide your WIFI network name and password in the text fields “WIFI SSID” and “WIFI Pwd”.  Avoid using the built-in “clock” SSID as your home WIFI network.
-1. Optionally set the “Daily Sleep” field with a new time for the clock to go to sleep.
-1. Optionally change the default the “Sleep Duration” field with the number of minutes the display will sleep each day.  For example, if you set the daily sleep time to 8:30 PM with 600 minutes of sleep (10 hour * 60 minutes), the display will show 8:29 PM then retract all its segments before reaching 8:30 PM.  At 6:00 AM the following day the display will wake up and start its display with 6:00 AM.
-1. Optionally set the “Temperature” dropdown to Fahrenheit or Celsius.  The default is Fahrenheit.
-1. Skip the “Display” settings for digits 0-3.  See the instructions on Segment Retract and Extend Adjustments that detail how settings are used to fine tune the distance each segment extends or retracts.
-1. Select the “submit” button to complete your settings as follows,  
+2. Optionally set the “Daily Sleep” field with a new time for the clock to go to sleep.
+3. Optionally change the default the “Sleep Duration” field with the number of minutes the display will sleep each day.  For example, if you set the daily sleep time to 8:30 PM with 600 minutes of sleep (10 hour * 60 minutes), the display will show 8:29 PM then retract all its segments before reaching 8:30 PM.  At 6:00 AM the following day the display will wake up and start its display with 6:00 AM.
+4. Optionally set the “Temperature” dropdown to Fahrenheit or Celsius.  The default is Fahrenheit.
+5. Skip the “Display” settings for digits 0-3.  See the instructions on Segment Retract and Extend Adjustments that detail how settings are used to fine tune the distance each segment extends or retracts.
+6. Select the “submit” button to complete your settings as follows,  
 
-![savedsettings]
+:::image type="content" source="media/savedsettings.png" alt-text="Successfully saved their settings":::
 
-7. The LEDs in the back of the display will turn on and off in the following sequence:
+1. The LEDs in the back of the display will turn on and off in the following sequence:
 
 |Seq  |LED  |Action  |Duration  |
 |:---------:|:---------:|:---------|:---------|
