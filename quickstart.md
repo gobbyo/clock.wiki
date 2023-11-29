@@ -23,7 +23,7 @@
 
 This page connects the display to your WIFI network.  Note that your display will not work until you successfully provide a valid SSID and Password to your WIFI network and select the “Submit” button.
 
-:::image type="content" source="media/segmentadjustmentlinks.png" alt-text="Settings admin page":::
+<image type="content" source="media/segmentadjustmentlinks.png" alt-text="Settings admin page">
 
 Following the diagram above:
 
@@ -34,7 +34,7 @@ Following the diagram above:
 5. Skip the “Display” settings for digits 0-3.  See the instructions on Segment Retract and Extend Adjustments that detail how settings are used to fine tune the distance each segment extends or retracts.
 6. Select the “submit” button to complete your settings as follows,  
 
-:::image type="content" source="media/savedsettings.png" alt-text="Successfully saved their settings":::
+<image type="content" source="media/savedsettings.png" alt-text="Successfully saved their settings">
 
 1. The LEDs in the back of the display will turn on and off in the following sequence:
 
