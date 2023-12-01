@@ -26,8 +26,8 @@ The display is a digital clock, date, indoor and outdoor temperature and humidit
   - ***Red LED***. The controller is connecting to the WIFI network.
   - ***Green LED***. The controller is connecting to the web for region, time, latitude and longitude, or to a local weather station.
   - ***Colons**. Controlls extending or retracting the colon segments.
-- **Digit Controllers (0-3)**. Controls extending, retracting, and lighting digits segments.
-- **Temperature and Humidity Sensor**. DHT11 blue 3 pin sensor located under the main controller.
+- **Digit Controllers (0-3)**. Controls extending, retracting, and lighting segments.
+- **Temperature and Humidity Sensor**. DHT11 temperature and humidity sensor located under the main controller.
 - **USB-C port**. Port for the 5v 4A power supply.
 - **Segment servo**. Motor that extends and retracts the segment.
 
