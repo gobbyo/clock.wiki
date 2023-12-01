@@ -25,7 +25,7 @@ The display is a digital clock, date, indoor and outdoor temperature and humidit
   - ***12/24 hour switch***. Changes the time display from 12 hour to 24 hour time.
   - ***Red LED***. The controller is connecting to the WIFI network.
   - ***Green LED***. The controller is connecting to the web for region, time, latitude and longitude, or to a local weather station.
-  - ***Colons**. Controlls extending or retracting the colon segments.
+  - ***Colons***. Controlls extending or retracting the colon segments.
 - **Digit Controllers (0-3)**. Controls extending, retracting, and lighting segments.
 - **Temperature and Humidity Sensor**. DHT11 temperature and humidity sensor located under the main controller.
 - **USB-C port**. Port for the 5v 4A power supply.
