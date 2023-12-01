@@ -55,9 +55,9 @@ When first installed, the servo is set to 100° and the pinion gear is positione
 1. Set one or more of the extend or retract angles for each segment A-G, see figure below.
 ![segmentadjustments]
 
-2. Click the “update” button.  Note that each segment will extend in order from A-G using your new setting.  After all the segments have been extended, they retract in order from A-G.
-3. Repeat the process until all the adjustments have been made.
-1 Reconnect the UART Tx and Rx connections.
+1. Click the “update” button.  Note that each segment will extend in order from A-G using your new setting.  After all the segments have been extended, they retract in order from A-G.
+1. Repeat the process until all the adjustments have been made.
+1. Reconnect the UART Tx and Rx connections.
 
 <!--images-->
 [powersupplyoff]: media/illustration-time-off.png
