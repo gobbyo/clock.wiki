@@ -46,5 +46,5 @@ Following the diagram above:
 |4     |Green         |The display attempts to obtain its longitude and latitude then connect to a local weather station to internally store the outdoor temperature and humidity.|5 seconds. If the LED continues to remain green longer than 5 seconds, then your WIFI network may be slow or not have internet connectivity.  Set the ON/OFF switch to “OFF” then turn off and on the power supply and try again.|
 
 <!-- images -->
-[segmentadjustment]: media/segmentadjustmentlinks.png
+[segmentadjustment]: media/controlsettings.png
 [savedsettings]: media/savedsettings.png
