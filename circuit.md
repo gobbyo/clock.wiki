@@ -19,7 +19,7 @@ Front or top side of the digit PCB.
 Back or bottom side of the digit PCB.
 ![digitpcbback]
 
-There are a lot of through holes on the PCB.  Many of the through holes are dupone connector pins. All dupont connector pins are soldered on the BACK with the pins facing up in the FRONT. The table below lists the through holes that need dupont connector pins.
+There are a lot of through holes on the PCB.  Many of the through holes are Dupont connector pins. All Dupont connector pins are soldered on the BACK with the pins facing up in the FRONT. The table below lists the through holes that need Dupont connector pins.
 
 | Item  |2 wire Female Dupont Connector |3 wire Female Dupont Connector  |Dupont  Connector Pins |
 |---------|---------|---------|---------|
@@ -29,13 +29,11 @@ There are a lot of through holes on the PCB.  Many of the through holes are dupo
 |Input Voltage |     1    |    0     |     2    |
 |*total*      |    10    |   7      |     41    |
 
-Segments for each digit have a corresponding SG90 servo, S1A through S7G, that mechanically extends and retracts the segment. The servos are mounted onto the back of the display following the segment assembly instructions. A 3-wire dupont connector from the servo is connected to the correponding set of pins on the top (or front) of the PCB for S1A through S7G.
+Segments for each digit have a corresponding SG90 servo, S1A through S7G, that mechanically extends and retracts the segment. The servos are mounted onto the back of the display following the segment assembly instructions. A 3-wire Dupont connector from the servo is connected to the correponding set of pins on the top (or front) of the PCB for S1A through S7G.
 
-Inside each segment are two LEDs. DO NOT solder the LEDs directly to the PCB as the LEDs are mounted behind each segment with a dupont 2 wire connector to the module.
+Inside each segment are two LEDs. DO NOT solder the LEDs directly to the PCB as the LEDs are mounted behind each segment with a Dupont 2 wire connector to the module.
 
-
-
-2N2222 bipolar transistors are needed to switch on the power to each servo just prior to extending or retracting the segment. The power to the servo is turned off after it extends or retracts its segment. This is needed to prevent the servo from prematurely wearing out by moving slightly back and forth while in a resting state.
+2N2222 bipolar transistors Q1-Q7 are soldered directly onto the PCB and needed to switch on the power to each servo just prior to extending or retracting the segment. The power to the servo is turned off after it extends or retracts its segment. This is needed to prevent the servo from prematurely wearing out by moving slightly back and forth while in a resting state.
 
 Digit circuit
 ![digitcircuit]
