@@ -38,9 +38,7 @@ Inside each segment are two LEDs. DO NOT solder the LEDs directly to the PCB as 
 Digit circuit
 ![digitcircuit]
 
-
 ## Prepare the Controller Circuit
-
 
 ![controllercircuit]
 
