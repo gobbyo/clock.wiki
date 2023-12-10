@@ -13,11 +13,11 @@ This section describes how to assemble the main controller and digit modules.
 
 Below are the digrams of the front and back of the digit module. The Gerber file to the digit pcb is located under the pcb directory at https://github.com/gobbyo/clock/blob/main/pcb/digit/Gerber_PCB_Clock%20Digit.zip.
 
-Front or top side of the digit PCB.
 ![digitpcbfront]
+*Figure. Front or top side of the digit PCB.*
 
-Back or bottom side of the digit PCB.
 ![digitpcbback]
+*Figure. Back or bottom side of the digit PCB.*
 
 There are a lot of through holes on the PCB.  Many of the through holes are Dupont connector pins. All Dupont connector pins are soldered on the BACK with the pins facing up in the FRONT. The table below lists the through holes that need Dupont connector pins.
 
