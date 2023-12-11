@@ -1,11 +1,11 @@
 
 # Assembling the Circuitry
 
-Connecting to WIFI and making calls to the internet for time, date, temperature, humidity, are from the main controlling PCB module with a Raspberry Pi Pico W.
+Connecting to WIFI and making calls to the internet for time, date, temperature, humidity, runs from code in the Raspberry Pi Pico W on the main controlling PCB module.
 
 The 5v power and commands sent across UART 0 are wired from the main controller module to each digit module.
 
-Each digit has a separate PCB module with a Raspberry Pi Pico.  It is the reponsibility of the digit module to display received commands for time, date, temperature and humidity from the main controller.  For example, for the time 7:27, digit 2 is responsible for displaying the "2".
+Each digit has a separate PCB module with a Raspberry Pi Pico.  It is the reponsibility of the digit module to display commands from the main controller module for time, date, temperature and humidity.  For example, for the time 7:27, digit 2 is responsible for displaying the "2".
 
 This section describes how to assemble the main controller and digit modules.
 
@@ -21,7 +21,7 @@ Below are the digrams of the front and back of the digit module. The Gerber file
 
 There are a lot of through holes on the PCB.  Many of the through holes are Dupont connector pins. All Dupont connector pins are soldered on the BACK with the pins facing up in the FRONT. The table below lists the through holes that need Dupont connector pins.
 
-| Item  |2 wire Female Dupont Connector |3 wire Female Dupont Connector  |Dupont  Connector Pins |
+| Item  |2 wire Female Dupont Connector |3 wire Female Dupont Connector  |Dupont  Connector Pins on PCB |
 |---------|---------|---------|---------|
 |Servo S1A-S7G |     0    |    7     |    21     |
 |LED (LED1-7)  |    7     |     0    |    14     |
@@ -40,11 +40,11 @@ Digit circuit
 
 ## Prepare the Controller Circuit
 
-![controllercircuit]
-
 ![controllerpcbfront]
 
 ![controllerpcbback]
+
+![controllercircuit]
 
 <!--images-->
 
