@@ -40,7 +40,18 @@ Digit circuit
 
 ## Prepare the Controller Circuit
 
+Below are the digrams of the front and back of the main controller module. The Gerber file to the main controller pcb is located under the pcb directory at https://github.com/gobbyo/clock/blob/main/pcb/digit/Gerber_PCB_Clock Digit.zip
+
 ![controllerpcbfront]
+
+
+| Item  |2 wire Female Dupont Connector |3 wire Female Dupont Connector  |Dupont  Connector Pins on PCB |
+|---------|---------|---------|---------|
+|Top & LWR servo, DHT11 sensor |     0    |    3     |    9     |
+|LED (LED_A & B)  |    2     |     0    |    4     |
+|UART 0        |     2    |     0    |    4     |
+|5v input rail |    0    |    0     |     12    |
+|*total*      |    4    |   3      |     29    |
 
 ![controllerpcbback]
 
